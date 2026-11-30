@@ -2,7 +2,7 @@ module github.com/zinxer/quant-decision-engine
 
 go 1.27.1
 
-require github.com/adshao/go-binance/v2 v2.8.12
+require github.com/adshao/go-binance/v2 v2.8.13
 
 require (
 	github.com/bitly/go-simplejson v0.5.0 // indirect
